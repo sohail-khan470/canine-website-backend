@@ -26,9 +26,9 @@ app.use(
 app.use(passport.initialize());
 app.use(passport.session());
 
-// app.use("/", (req, res) => {
-//   res.send("API is running...");
-// });
+app.use("/api/health", (req, res) => {
+  res.send("API is running...");
+});
 
 // API Routes
 app.use(
